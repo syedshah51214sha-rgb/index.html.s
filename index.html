@@ -6,68 +6,19 @@
     <title>Zulfiqar Loves Tafseer</title>
     <style>
         @import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@300;700&display=swap');
-
-        body, html {
-            margin: 0; padding: 0; width: 100%; overflow-x: hidden;
-            background-color: #050005; color: #fff; font-family: 'Montserrat', sans-serif;
-            scroll-behavior: smooth;
-        }
-
-        #canvas-hearts {
-            position: fixed; top: 0; left: 0; width: 100%; height: 100%; z-index: -1;
-        }
-
-        .hero {
-            height: 100vh; display: flex; flex-direction: column;
-            justify-content: center; align-items: center; text-align: center;
-            background: radial-gradient(circle, #2b0000 0%, #050005 100%);
-        }
-
-        .hero h1 {
-            font-family: 'Great Vibes', cursive;
-            font-size: 4.5rem; color: #ff4d6d; text-shadow: 0 0 20px #ff4d6d;
-            margin: 10px;
-        }
-
-        .content-section {
-            padding: 60px 20px; max-width: 800px; margin: auto; text-align: center;
-        }
-
-        .photo-box {
-            border: 10px solid #fff; padding: 5px; background: #fff;
-            transform: rotate(-2deg); box-shadow: 0 15px 50px rgba(255, 77, 109, 0.3);
-            margin: 40px 0; transition: 0.5s;
-        }
-
+        body, html { margin: 0; padding: 0; width: 100%; overflow-x: hidden; background-color: #050005; color: #fff; font-family: 'Montserrat', sans-serif; scroll-behavior: smooth; }
+        #canvas-hearts { position: fixed; top: 0; left: 0; width: 100%; height: 100%; z-index: -1; }
+        .hero { height: 100vh; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; background: radial-gradient(circle, #2b0000 0%, #050005 100%); }
+        .hero h1 { font-family: 'Great Vibes', cursive; font-size: 4.5rem; color: #ff4d6d; text-shadow: 0 0 20px #ff4d6d; margin: 10px; }
+        .content-section { padding: 60px 20px; max-width: 800px; margin: auto; text-align: center; }
+        .photo-box { border: 10px solid #fff; padding: 5px; background: #fff; transform: rotate(-2deg); box-shadow: 0 15px 50px rgba(255, 77, 109, 0.3); margin: 40px 0; transition: 0.5s; }
         .photo-box:nth-child(even) { transform: rotate(2deg); }
-        .photo-box img { width: 100%; display: block; border-radius: 2px; }
-
-        .letter-text {
-            font-size: 1.3rem; line-height: 2; margin: 30px 0;
-            background: rgba(255, 255, 255, 0.05); padding: 35px;
-            border-radius: 20px; border-left: 5px solid #ff4d6d;
-        }
-
-        .proposal-container {
-            height: 90vh; display: flex; flex-direction: column;
-            justify-content: center; align-items: center; background: #000;
-        }
-
-        .btn-main {
-            padding: 20px 50px; font-size: 2.2rem; background: #ff4d6d;
-            border: none; color: white; border-radius: 50px; cursor: pointer;
-            font-family: 'Great Vibes', cursive; box-shadow: 0 0 30px #ff4d6d;
-            transition: 0.3s;
-        }
-
-        #secret-message {
-            display: none; text-align: center; animation: fadeIn 2s ease;
-        }
-
-        .signature {
-            font-family: 'Great Vibes', cursive; font-size: 3rem; color: #ff4d6d;
-        }
-
+        .photo-box img { width: 100%; display: block; }
+        .letter-text { font-size: 1.3rem; line-height: 2; margin: 30px 0; background: rgba(255, 255, 255, 0.05); padding: 35px; border-radius: 20px; border-left: 5px solid #ff4d6d; }
+        .proposal-container { height: 90vh; display: flex; flex-direction: column; justify-content: center; align-items: center; background: #000; }
+        .btn-main { padding: 20px 50px; font-size: 2.2rem; background: #ff4d6d; border: none; color: white; border-radius: 50px; cursor: pointer; font-family: 'Great Vibes', cursive; box-shadow: 0 0 30px #ff4d6d; transition: 0.3s; }
+        #secret-message { display: none; text-align: center; animation: fadeIn 2s ease; }
+        .signature { font-family: 'Great Vibes', cursive; font-size: 3rem; color: #ff4d6d; }
         @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
     </style>
 </head>
@@ -75,7 +26,9 @@
 
     <canvas id="canvas-hearts"></canvas>
 
-    <div id="player"></div>
+    <audio id="mySong">
+        <source src="music.mp3" type="audio/mpeg">
+    </audio>
 
     <div class="hero">
         <p style="letter-spacing: 5px; opacity: 0.7;">FOR MY BEAUTIFUL QUEEN</p>
@@ -85,19 +38,12 @@
     </div>
 
     <div class="content-section">
-        <div class="photo-box">
-            <img src="pic1.jpg" alt="Syed and Syeda">
-        </div>
-
+        <div class="photo-box"><img src="pic1.jpg" alt="Syed and Syeda"></div>
         <div class="letter-text">
             Tafseer, tumhare aane se meri zindagi mein wo rang aaye hain jo maine kabhi khuwab mein bhi nahi dekhe thay. 
             Main, <strong style="color: #ff4d6d;">Syed Zulfiqar Mehdi Naqvi</strong>, aaj tum se wo kehna chahta hoon jo lafzon mein kehna mushkil hai.
         </div>
-
-        <div class="photo-box">
-            <img src="pic2.png" alt="Love Memory">
-        </div>
-
+        <div class="photo-box"><img src="pic2.png" alt="Love Memory"></div>
         <div class="letter-text">
             "Batwa main rakhoon teri sambhaal ke nishaniyan..." <br>
             Tumhara sath meri zindagi ka sab se bara inaam hai.
@@ -107,7 +53,7 @@
     <div class="proposal-container">
         <div id="before-click">
             <h2 style="font-size: 2rem; margin-bottom: 30px;">Tafseer, Mujhse Kuch Kehna Hai...</h2>
-            <button class="btn-main" onclick="startProposal()">Click Here, My Life</button>
+            <button class="btn-main" onclick="startEverything()">Click Here, My Life</button>
         </div>
 
         <div id="secret-message">
@@ -119,32 +65,17 @@
     </div>
 
     <script>
-        // YouTube API Load
-        var tag = document.createElement('script');
-        tag.src = "https://www.youtube.com/iframe_api";
-        var firstScriptTag = document.getElementsByTagName('script')[0];
-        firstScriptTag.parentNode.insertBefore(tag, firstScriptTag);
-
-        var player;
-        function onYouTubeIframeAPIReady() {
-            player = new YT.Player('player', {
-                height: '0',
-                width: '0',
-                videoId: 'hHny_1zYyQU', // Song ID for Nishan
-                playerVars: {
-                    'start': 35, // Is se gaana "Batwa main rakhoon" wali line ke kareeb se shuru hoga
-                    'playsinline': 1
-                }
+        function startEverything() {
+            // Play Music
+            var audio = document.getElementById("mySong");
+            audio.play().catch(function(error) {
+                console.log("Music play failed:", error);
             });
-        }
 
-        function startProposal() {
+            // Show Message
             document.getElementById('before-click').style.display = 'none';
             document.getElementById('secret-message').style.display = 'block';
             
-            // Play Music
-            player.playVideo();
-
             // Start Hearts Animation
             const canvas = document.getElementById('canvas-hearts');
             const ctx = canvas.getContext('2d');
@@ -152,13 +83,7 @@
             canvas.height = window.innerHeight;
             let hearts = [];
             function createHeart() {
-                return {
-                    x: Math.random() * canvas.width,
-                    y: canvas.height + 20,
-                    size: Math.random() * 10 + 5,
-                    speed: Math.random() * 2 + 1,
-                    opacity: Math.random() * 0.5 + 0.3
-                };
+                return { x: Math.random() * canvas.width, y: canvas.height + 20, size: Math.random() * 10 + 5, speed: Math.random() * 2 + 1, opacity: Math.random() * 0.5 + 0.3 };
             }
             for(let i=0; i<40; i++) hearts.push(createHeart());
             function draw() {
@@ -166,11 +91,8 @@
                 ctx.fillStyle = '#ff4d6d';
                 hearts.forEach(h => {
                     ctx.globalAlpha = h.opacity;
-                    ctx.beginPath();
-                    ctx.arc(h.x, h.y, h.size, 0, Math.PI * 2);
-                    ctx.fill();
-                    h.y -= h.speed;
-                    if(h.y < -20) h.y = canvas.height + 20;
+                    ctx.beginPath(); ctx.arc(h.x, h.y, h.size, 0, Math.PI * 2); ctx.fill();
+                    h.y -= h.speed; if(h.y < -20) h.y = canvas.height + 20;
                 });
                 requestAnimationFrame(draw);
             }
